@@ -1,0 +1,22 @@
+<div class="card flex justify-center">
+  <p-autoComplete
+    [(ngModel)]="value"
+    [suggestions]="items"
+    (completeMethod)="search($event)"
+    field="name"
+    placeholder="search user ..."
+    dropdown="true"
+    [style]="{'width':'300px'}"
+    [inputStyle]="{'width':'100%'}"
+    panelStyleClass="w-[300px]"
+    >
+    <ng-template let-item pTemplate="item">
+      <div class="flex flex-row items-center gap-2 p-1">
+        <i class="pi pi-user text-blue-500 p-2"></i>
+        <span class="font-semibold">{{item.name}}</span>
+        <span class="text-gray-400">-</span>
+        <small class="text-gray-500">{{item.role}}</small>
+      </div>
+    </ng-template>
+  </p-autoComplete>
+</div>

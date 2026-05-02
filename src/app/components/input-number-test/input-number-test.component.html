@@ -1,0 +1,19 @@
+<p-fluid class="card flex flex-wrap gap-4">
+  <div class="flex-auto">
+    <label for="stacked" class="mb-2 block font-bold">Stacked</label>
+    <p-input-number [(ngModel)]="value1" [showButtons]="true" inputId="stacked" mode="currency" currency="USD" ></p-input-number>
+  </div>
+  <div class="flex-auto">
+      <label class="mb-2 block font-bold" for="minmax-buttons">Min-Max Boundaries</label>
+      <p-inputnumber
+        [(ngModel)]="value2"
+        mode="decimal"
+        [showButtons]="true"
+        inputId="minmax-buttons"
+        [min]="0"
+        [max]="100"
+        [minFractionDigits]="0"
+        [maxFractionDigits]="0"
+      />
+  </div>
+</p-fluid>

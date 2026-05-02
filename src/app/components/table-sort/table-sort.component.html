@@ -1,0 +1,34 @@
+<div class="card">
+  <p-table #dt [value]="products" [tableStyle]="{'min-width':'60rem'}" [customSort]="true" (sortFunction)="customSort($event)">
+    <ng-template #header>
+      <tr>
+        <th pSortableColumn="code" style="width:20%">
+          Code
+          <p-sortIcon field="code"></p-sortIcon>
+        </th>
+        <th pSortableColumn="name" style="width:20%">
+          Name
+          <p-sortIcon field="name"></p-sortIcon>
+        </th>
+        <th pSortableColumn="category" style="width:20%">
+          Category
+          <p-sortIcon field="category"></p-sortIcon>
+        </th>
+        <th pSortableColumn="quantity" style="width:20%">
+          Quantity
+          <p-sortIcon field="quantity"></p-sortIcon>
+        </th>
+      </tr>
+    </ng-template>
+
+    <ng-template #body let-product>
+      <tr>
+        <td>{{product.code}}</td>
+        <td>{{product.name}}</td>
+        <td>{{product.category}}</td>
+        <td>{{product.quantity}}</td>
+      </tr>
+    </ng-template>
+
+  </p-table>
+</div>

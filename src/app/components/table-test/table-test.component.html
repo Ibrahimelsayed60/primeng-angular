@@ -1,0 +1,42 @@
+<!-- <div class="card">
+  <p-table [value]="products" [tableStyle]="{'mini-width':'50rem'}">
+    <ng-template #header>
+      <tr>
+        <th>Code</th>
+        <th>Name</th>
+        <th>Category</th>
+        <th>Quantity</th>
+      </tr>
+    </ng-template>
+
+    <ng-template #body let-product>
+      <tr>
+        <td>{{product.code}}</td>
+        <td>{{product.name}}</td>
+        <td>{{product.category}}</td>
+        <td>{{product.quantity}}</td>
+      </tr>
+    </ng-template>
+  </p-table>
+</div> -->
+
+<div class="card">
+  <p-table [columns]="cols" [value]="products" [tableStyle]="{'mini-width':'50rem'}">
+    <ng-template #header let-columns>
+      <tr>
+        @for(col of columns; track col){
+          <th>{{col.header}}</th>
+        }
+      </tr>
+    </ng-template>
+
+    <ng-template #body let-rawData let-columns="columns">
+      <tr>
+        @for(col of columns; track col){
+          <td>{{rawData[col.field]}}</td>
+        }
+      </tr>
+
+    </ng-template>
+  </p-table>
+</div>

@@ -1,0 +1,50 @@
+<div class="mb-4 p-8 flex items-center justify-center">
+  <p-card [style]="{width:'25rem', overflow:'hidden'}">
+    <ng-template #header>
+      <img src="https://primefaces.org/cdn/primeng/images/card-ng.jpg" class="w-full" alt="card">
+    </ng-template>
+    <ng-template #title>Advanced Card</ng-template>
+    <ng-template #subtitle> Card Subtitle </ng-template>
+    <p>
+      Lorem ipsum, dolor sit amet consectetur adipisicing elit. Minus a itaque iure quod, qui excepturi architecto magnam enim iste corporis.
+    </p>
+    <ng-template #footer>
+      <div class="flex gap-4 mt-1">
+        <p-button label="cancel" severity="secondary" class="w-full" [outlined]="true" styleClass="w-full"></p-button>
+        <p-button label="save" class="w-full" styleClass="w-full"></p-button>
+      </div>
+    </ng-template>
+  </p-card>
+
+</div>
+
+<div class="grid grid-cols-3 gap-4">
+
+  <!-- Card 1 -->
+  <p-card class="text-center">
+    <div class="flex flex-col items-center gap-2">
+      <i class="pi pi-clock text-orange-500 text-2xl"></i>
+      <span class="text-2xl font-bold">0</span>
+      <span class="text-gray-500">Assigned to Me</span>
+    </div>
+  </p-card>
+
+  <!-- Card 2 -->
+  <p-card class="text-center">
+    <div class="flex flex-col items-center gap-2">
+      <i class="pi pi-file text-blue-500 text-2xl"></i>
+      <span class="text-2xl font-bold">1</span>
+      <span class="text-gray-500">Items Added</span>
+    </div>
+  </p-card>
+
+  <!-- Card 3 -->
+  <p-card class="text-center">
+    <div class="flex flex-col items-center gap-2">
+      <i class="pi pi-check-circle text-green-500 text-2xl"></i>
+      <span class="text-2xl font-bold">1</span>
+      <span class="text-gray-500">Pending Delivery</span>
+    </div>
+  </p-card>
+
+</div>
